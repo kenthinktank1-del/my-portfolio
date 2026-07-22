@@ -1,0 +1,8 @@
+Content-Type: text/x-zim-wiki
+Wiki-Format: zim 0.6
+Creation-Date: 2025-11-23T14:15:24+03:00
+
+====== Home ======
+Created Sunday 23 November 2025
+
+postgresql://neondb_owner:npg_UmSakR95TtCY@ep-hidden-snow-a5brdkut.us-east-2.aws.neon.tech/neondb?sslmode=require
